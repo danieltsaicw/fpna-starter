@@ -1,0 +1,10 @@
+{
+  "_comment": "每月預算（USD）。key 是類別或人名，改額度只動這支。",
+  "default_monthly_budget_usd": 200,
+  "categories": {
+    "saas": 100,
+    "infra": 50,
+    "domains": 20,
+    "hardware": 0
+  }
+}
